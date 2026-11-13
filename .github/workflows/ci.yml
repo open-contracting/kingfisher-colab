@@ -19,6 +19,7 @@ jobs:
           # https://jupyter-core.readthedocs.io/en/stable/changelog.html#migrate-to-standard-platform-directories
           JUPYTER_PLATFORM_DIRS: 1
         # The tests must be run with ipython. However, ipython always returns exit code 0.
+        shell: bash
         run: |
           ipython -m pytest -- -W error --cov ocdskingfishercolab > pytest.out
           cat pytest.out
